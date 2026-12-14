@@ -1,0 +1,18 @@
+[
+  {"id": "hero", "out": "hero.png", "transparent": false,
+   "prompt": "Create an image. A classical oil painting in the style of the Old Masters, warm light and soft chiaroscuro but overall BRIGHT and luminous (no dark background): an ancient Greek agora in front of a marble temple with Ionic columns, a calm magistrate in white toga holding scales of justice, citizens and merchants in robes presenting scrolls and documents, golden afternoon light, palette of ivory, warm gold and soft teal-blue sky. Wide landscape format 16:9, painterly brushstrokes, museum quality. No text, no letters, no frame."},
+  {"id": "dau-tu", "out": "dau-tu.png", "transparent": false,
+   "prompt": "Create an image. Square 1:1 classical oil painting detail, bright and luminous Old Masters style, ivory, gold and soft teal palette, no dark background: two merchants in Greek robes shaking hands over a marble table with an unrolled scroll and gold coins, a ship with sails visible through a columned window. No text, no letters, no frame."},
+  {"id": "doanh-nghiep", "out": "doanh-nghiep.png", "transparent": false,
+   "prompt": "Create an image. Square 1:1 classical oil painting detail, bright and luminous Old Masters style, ivory, gold and soft teal palette, no dark background: a scribe in Greek robes sealing a document with a wax seal at a marble desk, quill and scrolls, warm window light. No text, no letters, no frame."},
+  {"id": "dat-dai", "out": "dat-dai.png", "transparent": false,
+   "prompt": "Create an image. Square 1:1 classical oil painting, bright and luminous Old Masters style, ivory, gold and soft teal palette: an ancient Greek surveyor in robes measuring land with a rod beside a boundary stone, rolling green fields and olive trees, a small temple on a hill, soft sky. No text, no letters, no frame."},
+  {"id": "thue", "out": "thue.png", "transparent": false,
+   "prompt": "Create an image. Square 1:1 classical oil painting detail, bright and luminous Old Masters style, ivory, gold and soft teal palette, no dark background: an elderly Greek treasurer in robes counting coins on a balance scale and writing in a ledger tablet, marble columns behind. No text, no letters, no frame."},
+  {"id": "lao-dong", "out": "lao-dong.png", "transparent": false,
+   "prompt": "Create an image. Square 1:1 classical oil painting, bright and luminous Old Masters style, ivory, gold and soft teal palette, no dark background: a foreign traveller in a cloak being welcomed by a Greek official at a columned gateway, the official handing him a sealed scroll of permission. No text, no letters, no frame."},
+  {"id": "dinh-cu", "out": "dinh-cu.png", "transparent": false,
+   "prompt": "Create an image. Square 1:1 classical oil painting, bright and luminous Old Masters style, ivory, gold and soft teal palette: a family in Greek robes arriving at a sunny coastal city with marble buildings, carrying belongings, hopeful mood, ships in the harbour behind. No text, no letters, no frame."},
+  {"id": "luat-su", "src": "../team/giam-doc.jpg", "out": "luat-su.png",
+   "subject": "Subject: only the man (lawyer) in the photo, head, shoulders and upper torso with his suit. Keep his face, hair, glasses and clothing exactly identical, do not beautify or change identity. Remove the entire background."}
+]

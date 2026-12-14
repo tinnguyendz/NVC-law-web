@@ -1,0 +1,4 @@
+[
+  {"id": "nen-khong-cot", "src": "hanh-lang.png", "out": "nen-khong-cot.png", "transparent": false,
+   "prompt": "Edit the attached image. Keep EXACTLY the same camera position, perspective, framing, lighting, colors and every architectural element, pixel-aligned with the original, but REMOVE ALL the freestanding columns on both sides of the aisle (the whole row of Corinthian columns with their bases and capitals). Where the columns were, show what is behind them: the side walls with the teal arched niches continuing, the marble floor with the meander borders continuing, sunlight stripes on the floor. Keep the coffered wooden ceiling, the upper walls with clerestory windows and carved friezes (they now rest on the side walls), the door with its pediment portal exactly as is. Same size, same aspect ratio. No people, no text."}
+]

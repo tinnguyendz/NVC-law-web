@@ -1,0 +1,13 @@
+_cu/
+*.zip
+*.log
+assets/img/cover4/*.png
+assets/img/cover4/lop/
+assets/img/cover4/upscale/
+assets/img/cover4/ref/
+assets/img/bannerVNJ-*
+.claude/settings.local.json
+.claude/
+CLAUDE.md
+docs/
+huong-dan-lam-cover.md
