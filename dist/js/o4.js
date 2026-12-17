@@ -1,6 +1,5 @@
-/* NVC Law Firm – Option 4, phần dưới: hiện dần khi cuộn, danh sách lĩnh vực đổi ảnh, đếm số, form demo. */
+/* NVC Law Firm – phần nội dung dưới cover (mọi trang): hiện dần khi cuộn, danh sách lĩnh vực đổi ảnh, đếm số, form demo. */
 (() => {
-  if (document.documentElement.getAttribute('data-op') !== '4') return;
   const root = document.querySelector('.o4');
   if (!root) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -43,17 +42,30 @@
     nums.forEach((n) => { n.textContent = '0'; io2.observe(n); });
   }
 
-  // Form demo: kiểm tra 2 ô bắt buộc, không gửi đi
-  const form = document.getElementById('o4Form'), ok = document.getElementById('o4Ok');
-  if (form) form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    let good = true;
-    form.querySelectorAll('[required]').forEach((f) => {
-      const bad = !f.value.trim();
-      f.classList.toggle('bad', bad);
-      f.setAttribute('aria-invalid', String(bad));
-      if (bad && good) { f.focus(); good = false; }
+  // Bộ lọc (tin tức, vị trí tuyển dụng): nút [data-filter] ẩn/hiện các phần tử [data-cat] cùng section
+  root.querySelectorAll('[data-filter]').forEach((btn) => btn.addEventListener('click', () => {
+    const sec = btn.closest('section'), val = btn.dataset.filter;
+    sec.querySelectorAll('[data-filter]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    sec.querySelectorAll('[data-cat]').forEach((el) => { el.hidden = !(val === 'all' || el.dataset.cat === val); });
+  }));
+
+  // Nút "Ứng tuyển vị trí này": chọn sẵn vị trí trong form
+  const jobSel = document.getElementById('jobSel');
+  root.querySelectorAll('[data-job]').forEach((a) => a.addEventListener('click', () => { if (jobSel) jobSel.value = a.dataset.job; }));
+
+  // Form demo: kiểm tra các ô bắt buộc, không gửi đi
+  root.querySelectorAll('form.o4-form').forEach((form) => {
+    const ok = form.querySelector('.form-ok');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let good = true;
+      form.querySelectorAll('[required]').forEach((f) => {
+        const bad = !f.value.trim();
+        f.classList.toggle('bad', bad);
+        f.setAttribute('aria-invalid', String(bad));
+        if (bad && good) { f.focus(); good = false; }
+      });
+      if (good && ok) { ok.hidden = false; form.reset(); }
     });
-    if (good) { ok.hidden = false; form.reset(); }
   });
 })();

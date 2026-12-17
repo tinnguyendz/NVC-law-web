@@ -3,8 +3,8 @@
   --teal-light:#55BFBC; --teal:#247E87; --teal-ink:#1B6870; /* teal-ink: bản đậm hơn của #247E87 cho chữ nhỏ, đạt tương phản 4.5:1 */
   --ink:#1F3B3E; --cream:#F7F4EB; --white:#FFFFFF;
   --text:#2B4144; --muted:#4F6366; --line:rgba(31,59,62,.18);
-  --font-head:'Playfair Display',Georgia,'Times New Roman',serif;
-  --font-body:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-head:'Noto Serif Display',Georgia,'Times New Roman',serif;
+  --font-body:'Lexend',system-ui,-apple-system,'Segoe UI',sans-serif;
   --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:2.5rem; --s5:4rem; --s6:6.5rem;
   --wrap:1180px; --header-h:76px;
 }
