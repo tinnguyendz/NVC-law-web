@@ -347,3 +347,6 @@ em{font-style:normal}
 .det--teal .det-ic{border-color:var(--gold);color:var(--gold);background:rgba(255,198,41,.1)}
 .det-no small{margin-left:0}
 .det-ic .ic{fill:currentColor;stroke:none}
+
+/* Nút chuyển phương án trang chủ */
+.pa-sw{position:fixed;left:50%;bottom:16px;z-index:95;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:99px;background:rgba(31,59,62,.94);box-shadow:0 16px 36px -14px rgba(0,0,0,.55);white-space:nowrap;font:500 13px/1 Lexend,Montserrat,system-ui,sans-serif}.pa-sw a{display:grid;place-items:center;height:38px;padding:0 16px;border-radius:99px;color:#fff;text-decoration:none}.pa-sw a:hover{background:rgba(255,255,255,.14)}.pa-sw a[aria-current]{background:#FFC629;color:#1F3B3E;font-weight:600}@media (max-width:480px){.pa-sw{bottom:max(12px,env(safe-area-inset-bottom));font-size:12.5px}.pa-sw a{height:36px;padding:0 14px}}
