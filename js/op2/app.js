@@ -49,7 +49,7 @@
     root.setAttribute('data-op', op);
     opBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-op') === op)); });
     try { localStorage.setItem('nvc-op', op); } catch (e) {}
-    try { var u = new URL(location.href); u.searchParams.set('op', op); history.replaceState(null, '', u); } catch (e) {}
+    // không gắn ?op= vào địa chỉ trang nữa
   }
   opBtns.forEach(function (b) { b.addEventListener('click', function () {
     var next = b.getAttribute('data-set-op'), prev = root.getAttribute('data-op');

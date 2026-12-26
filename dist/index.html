@@ -1,53 +1,324 @@
 <!doctype html>
-<html lang="vi" data-op="4">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
-<script>if(new URLSearchParams(location.search).get('op')==='2')location.replace('phuong-an-2.html');</script>
-<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NVC Law Firm – Công ty Luật Quốc tế NVC</title>
-<meta name="description" content="Công ty Luật TNHH MTV Quốc tế NVC tại Huế: tư vấn luật đầu tư, doanh nghiệp, đất đai, thuế – kế toán và giấy phép lao động cho nhà đầu tư và người nước ngoài tại Việt Nam.">
+<meta name="description" content="Công ty Luật TNHH MTV Quốc tế NVC tại Huế: tư vấn luật đầu tư, doanh nghiệp, đất đai, thuế – kế toán và giấy phép lao động cho nhà đầu tư trong nước và nước ngoài.">
 <link rel="icon" href="assets/img/logo-nvc.png">
-<link rel="preload" href="assets/fonts/NotoSerifDisplay-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/Lexend-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/fonts.css?v=3">
-<link rel="stylesheet" href="css/style.css?v=67">
-<link rel="stylesheet" href="css/pages.css?v=15">
+<link rel="preload" href="assets/fonts/PlayfairDisplay-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Montserrat-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.setAttribute('data-op','2');</script>
+<link rel="stylesheet" href="css/op2/fonts.css?v=1">
+<link rel="stylesheet" href="css/op2/style.css?v=54">
+<style>.pa-sw{position:fixed;left:50%;bottom:16px;z-index:95;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:99px;background:rgba(31,59,62,.94);box-shadow:0 16px 36px -14px rgba(0,0,0,.55);white-space:nowrap;font:500 13px/1 Lexend,Montserrat,system-ui,sans-serif}.pa-sw a{display:grid;place-items:center;height:38px;padding:0 16px;border-radius:99px;color:#fff;text-decoration:none}.pa-sw a:hover{background:rgba(255,255,255,.14)}.pa-sw a[aria-current]{background:#FFC629;color:#1F3B3E;font-weight:600}@media (max-width:480px){.pa-sw{bottom:max(12px,env(safe-area-inset-bottom));font-size:12.5px}.pa-sw a{height:36px;padding:0 14px}}.op-switch{display:none}.grp-lab{margin:0 0 8px}.area-groups .grp-lab:not(:first-child){margin-top:36px}
+.about-p2{background:var(--white);border-bottom:1px solid var(--line)}
+.val-list .val{display:grid;grid-template-columns:20px 1fr;gap:16px;padding:22px 8px;border-bottom:1px solid var(--line)}
+.val-list .ic{color:var(--teal);margin-top:4px}.val-list h3{margin-bottom:4px}.val-list p{font-size:15px;color:var(--t2);margin:0}
+@media (min-width:901px){.nav{gap:22px}.nav a{white-space:nowrap;font-size:14.5px}.hdr-cta,.brand strong{white-space:nowrap}}
+@media (min-width:901px) and (max-width:1320px){.nav{gap:14px}.nav a{font-size:13.5px}.brand small{display:none}}
+@media (min-width:901px) and (max-width:1100px){.hdr-cta{display:none}}
+.brand img,.brand picture{flex-shrink:0}
+.p2-proc{padding-block:var(--sec)}
+.p2-steps{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--line)}
+.p2-steps li{padding-top:24px}
+.p2-steps span{display:grid;place-items:center;width:44px;height:44px;margin-bottom:16px;border:1px solid var(--gold-deep);border-radius:50%;font-family:var(--font-head);font-size:20px;color:var(--teal)}
+.p2-steps h3{font-size:19px;margin:0 0 8px}.p2-steps p{font-size:15px;color:var(--t2);margin:0}
+.p2-quotes{padding-block:var(--sec);background:var(--white);border-top:1px solid var(--line)}
+.p2-qgrid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:40px}
+.p2-qgrid figure{margin:0;padding:28px 28px 24px;border-top:3px solid var(--gold);background:var(--cream)}
+.p2-qgrid blockquote{margin:0 0 18px;font-family:var(--font-head);font-size:18px;line-height:1.6;color:var(--ink)}
+.p2-qgrid figcaption{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--t2)}
+.p2-qgrid figcaption span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--font-head)}
+@media (max-width:900px){.p2-steps{grid-template-columns:1fr 1fr}.p2-qgrid{grid-template-columns:1fr}}
+@media (max-width:560px){.p2-steps{grid-template-columns:1fr}}
+
+/* Các phần theo thiết kế Option 1 cũ (trích từ css/style.css + css/pages.css) */
+.p2o1{background:var(--cream)}
+.p2o1 section{padding-block:var(--sec)}
+.p2o1 h2{font:500 clamp(32px,3.6vw,52px)/1.12 var(--font-head);letter-spacing:-.01em;margin:0 0 20px;text-wrap:balance}
+.p2o1 h2 em{font-style:normal;color:var(--teal)}
+.p2o1 .o4-values h2 em{color:var(--gold)}
+.p2o1 .o4-about{background:var(--cream)}
+.o4-values-grid--4{grid-template-columns:repeat(4,1fr)}
+.o4-values-grid--4 article{padding-inline:24px}
+@media (max-width:1100px){.o4-values-grid--4{grid-template-columns:1fr 1fr}.o4-values-grid--4 article:nth-child(odd){border-left:0;padding-left:0}.o4-values-grid--4 article:nth-child(n+3){border-top:1px solid var(--line-teal);margin-top:32px}}
+@media (max-width:600px){.o4-values-grid--4{grid-template-columns:1fr}.o4-values-grid--4 article{padding:28px 0;margin-top:0!important;border-left:0}.o4-values-grid--4 article:nth-child(n+2){border-top:1px solid var(--line-teal)}}
+.svc2-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,32px)}
+.svc2-card{background:var(--white);border-top:3px solid var(--gold);display:flex;flex-direction:column;box-shadow:0 30px 60px -36px rgba(31,59,62,.3)}
+.svc2-card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--teal)}
+.svc2-card figure img{width:100%;height:100%;object-fit:cover}
+.svc2-body{padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;flex:1}
+.svc2-tag{display:flex;align-items:center;gap:10px;margin:0 0 8px;font:500 clamp(22px,1.9vw,26px)/1.2 var(--font-head);color:var(--ink)}
+.svc2-tag .ic{width:26px;height:26px;color:var(--gold-deep)}
+.svc2-list{list-style:none;padding:0;margin:0 0 28px;border-top:1px solid var(--line)}
+.svc2-list li{border-bottom:1px solid var(--line)}
+.svc2-list a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;text-decoration:none;font-size:14px;line-height:1.55;color:var(--t2);transition:color .2s,padding .3s var(--ease)}
+.svc2-list b{display:block;font:600 18px/1.3 var(--font-head);color:var(--ink);margin-bottom:2px;transition:color .2s}
+.svc2-list .ic{color:var(--gold-deep);transition:transform .3s var(--ease)}
+.svc2-list a:hover{padding-left:8px}.svc2-list a:hover b{color:var(--teal)}.svc2-list a:hover .ic{transform:translateX(4px)}
+.svc2-body .btn{align-self:flex-start;margin-top:auto}
+@media (max-width:1100px){.svc2-grid{grid-template-columns:1fr 1fr}.svc2-card:last-child{grid-column:1/-1}}
+@media (min-width:761px) and (max-width:1100px){.svc2-card:last-child{flex-direction:row}.svc2-card:last-child figure{flex:0 0 44%;aspect-ratio:auto}}
+@media (max-width:760px){.svc2-grid{grid-template-columns:1fr}}
+.p2o1 .proc{background:var(--white)}
+.proc-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.proc-list li{position:relative;padding:0 28px 0 0}
+.proc-list li+li{padding-left:28px;border-left:1px solid var(--line)}
+.proc-no{display:grid;place-items:center;width:52px;height:52px;margin-bottom:20px;border:1px solid var(--gold-deep);border-radius:50%;font:normal 500 24px/1 var(--font-head);color:var(--teal);background:var(--cream)}
+.proc-list h3{font:600 20px/1.3 var(--font-head);margin:0 0 10px}
+.proc-list p{margin:0;font-size:15px;color:var(--t2)}
+@media (max-width:1024px){.proc-list{grid-template-columns:1fr 1fr;row-gap:40px}.proc-list li:nth-child(3){padding-left:0;border-left:0}}
+@media (max-width:600px){.proc-list{grid-template-columns:1fr;row-gap:0}.proc-list li,.proc-list li+li,.proc-list li:nth-child(3){padding:24px 0 24px 72px;border-left:0;border-top:1px solid var(--line)}.proc-list li:first-child{border-top:0}.proc-no{position:absolute;left:0;top:24px;margin:0}}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
+.quote{position:relative;margin:0;padding:48px 32px 28px;background:var(--white);border-top:3px solid var(--gold)}
+.quote::before{content:"\201C";position:absolute;left:28px;top:4px;font:500 72px/1 var(--font-head);color:var(--gold-deep)}
+.quote p{font:normal 500 18px/1.65 var(--font-head);color:var(--ink);margin:0 0 20px}
+.quote footer{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--t2)}
+.quote-av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--white);display:grid;place-items:center;font:600 17px/1 var(--font-head)}
+@media (max-width:760px){.quotes{grid-template-columns:1fr}}
+
+/* Ban lãnh đạo + Đặt lịch + chân trang theo Option 1 cũ */
+.p2o1b .o4-lead{background:#1F3B3E;color:#fff}
+.p2o1b .o4-lead h2{color:#fff}.p2o1b .o4-lead h2 em{color:var(--gold)}
+.p2o1b .o4-lead blockquote p{font:normal 500 clamp(19px,1.7vw,23px)/1.55 var(--font-head);color:#fff}
+.p2o1b .o4-lead-facts dt{color:#fff}
+.p2o1b .o4-book{background:var(--cream)}
+.p2o1b .o4-form .err{font-style:normal;font-size:13px;color:var(--err)}
+.p2o1b .o4-form .err:empty{display:none}
+@media (max-width:860px){.p2o1b .o4-lead-fig{max-width:360px;outline-offset:10px}}
+@media (max-width:560px){.p2o1b .o4-contact,.p2o1b .o4-form .row2,.p2o1b .o4-lead-facts{grid-template-columns:1fr}}
+.ftr{background:#1F3B3E}
+.ftr-slogan{font-weight:500}
+.ftr-links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line-teal)}
+.ftr-links a{font-size:14px;color:var(--on-teal)}.ftr-links a:hover{color:#fff}
+.ftr-bottom{margin-top:24px}
+
+/* ===== Vàng chủ đạo (góp ý sếp): khối nền vàng + nhấn vàng ===== */
+:root{--on-gold:rgba(31,59,62,.82);--line-gold:rgba(31,59,62,.2)}
+/* 2. Tiêu đề nhấn: chữ đậm + vệt bút dạ vàng phía dưới */
+.p2o1 h2 em,.acts h2 em{color:inherit;background:linear-gradient(transparent 60%,var(--gold) 60%,var(--gold) 92%,transparent 92%);padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.o4-lab span{background:var(--gold-deep);opacity:1}
+.o4-head--c .o4-lab::after{background:var(--gold-deep);opacity:1}
+.o4-lab .ic{color:var(--gold-deep)}
+/* 3. Giá trị cốt lõi: thẻ nền nhạt, icon tròn vàng đậm (theo mẫu tham khảo) */
+.p2o1 .o4-values{background:var(--white);color:var(--ink)}
+.p2o1 .o4-values .wrap{max-width:calc(var(--wrap) * 1.2)}
+.p2o1 .o4-values h2{color:var(--ink)}
+.p2o1 .o4-values h2 em{background:none;color:var(--ink);padding:0}
+.p2o1 .o4-values .o4-lab{color:var(--teal)}
+.p2o1 .o4-values .o4-lab .ic{color:var(--gold-deep)}
+.p2o1 .o4-values .o4-lab span,.p2o1 .o4-values .o4-head--c .o4-lab::after{background:var(--gold-deep)}
+.p2o1 .o4-values-grid{border-top:0;gap:clamp(16px,2vw,28px)}
+.p2o1 .o4-values article,.p2o1 .o4-values article:first-child{padding:clamp(28px,2.6vw,36px) clamp(24px,2.2vw,32px) clamp(32px,3vw,40px);border:1px solid rgba(212,160,23,.28)!important;margin:0!important;background:#FFF6DC;box-shadow:0 2px 4px rgba(31,59,62,.08),0 14px 32px -14px rgba(31,59,62,.34);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background-color .3s var(--ease),border-color .3s var(--ease)}
+.p2o1 .o4-values article{position:relative;overflow:hidden;isolation:isolate}
+.p2o1 .o4-values article::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--teal);transform:scaleY(0);transform-origin:50% 100%;transition:transform .55s cubic-bezier(.65,0,.35,1)}
+.p2o1 .o4-values article:hover::before{transform:scaleY(1)}
+.p2o1 .o4-values article:hover{transform:translateY(-4px);box-shadow:0 24px 44px -30px rgba(36,126,135,.55)}
+@media (prefers-reduced-motion:reduce){.p2o1 .o4-values article::before{transition:none}.p2o1 .o4-values article{transition:none!important}}
+.p2o1 .o4-values article h3,.p2o1 .o4-values article p{transition:color .4s ease .1s}
+.p2o1 .o4-values article:hover h3,.p2o1 .o4-values article:hover p{color:#fff}
+.p2o1 .o4-values article .ic{box-sizing:border-box;width:64px;height:64px;padding:17px;border-radius:50%;background:var(--gold-deep);color:var(--white)}
+.p2o1 .o4-values h3{color:var(--ink);font-weight:500;font-size:clamp(21px,1.7vw,24px);margin:28px 0 14px}
+.p2o1 .o4-values p{color:var(--t2);font-size:15px;line-height:1.7}
+@media (max-width:1100px){.p2o1 .o4-values-grid--4{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.p2o1 .o4-values-grid--4{grid-template-columns:1fr}}
+/* 4. Số liệu, thẻ dịch vụ, quy trình: nhấn vàng rõ hơn */
+.o4-stats dt{color:var(--ink)}
+.svc2-card{border-top-width:6px}
+.svc2-tag .ic{color:var(--gold-deep)}
+.proc-no{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:600}
+/* 5. Phản hồi khách hàng: nền ảnh tối, chữ trắng, khung 2 vạch vàng (theo mẫu tham khảo) */
+.p2o1 .qx{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding-block:clamp(48px,6vw,80px);text-align:center}
+.qx-bg{position:absolute;inset:0;z-index:0}
+.qx-bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35)}
+.qx-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,59,62,.86),rgba(20,38,40,.9))}
+.qx-in{position:relative;z-index:1;max-width:980px;display:flex;flex-direction:column;align-items:center}
+.qx-line{position:relative;display:block;width:min(100%,720px);height:1px;background:rgba(255,198,41,.55)}
+.qx-line::before,.qx-line::after{content:"";position:absolute;top:-2px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.qx-line::before{left:0}.qx-line::after{right:0}
+.qx-mark{display:grid;place-items:center;width:52px;height:52px;margin:24px 0 12px;border:1px solid rgba(255,255,255,.7);border-radius:50%;font:500 34px/1 var(--font-head);padding-top:14px;box-sizing:border-box;color:#fff}
+.qx-lab{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.p2o1 .qx h2{color:#fff;margin:0 0 24px}
+.qx-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,32px);text-align:left;margin-bottom:28px;width:100%}
+.qx-q{margin:0;padding:clamp(22px,2.4vw,30px) clamp(24px,2.6vw,34px);background:rgba(10,22,24,.55);backdrop-filter:blur(2px);border:1px solid rgba(255,255,255,.06)}
+.qx-qm{display:block;height:34px;margin-bottom:10px;font:700 68px/1 var(--font-head);color:var(--gold)}
+.qx-q blockquote{margin:0}
+.qx-q p{margin:0 0 14px;font-size:15.5px;line-height:1.7;color:#fff}
+.qx-q figcaption{font-size:14px;font-weight:500;color:var(--gold)}
+.qx-btn{border-radius:99px;margin-bottom:44px}
+@media (max-width:760px){.qx-grid{grid-template-columns:1fr}}
+/* Về chúng tôi: bớt vàng, chữ nhấn về xanh như cũ */
+.p2o1 .o4-about h2 em,.p2o1 .svc2 h2 em,.p2o1b .o4-book h2 em{background:none;color:var(--teal);padding:0}
+/* 6. Ban lãnh đạo + đặt lịch */
+.p2o1b .o4-lead h2 em{background:none;color:var(--gold);padding:0}
+.p2o1b .o4-lead-fig{outline:2px solid var(--gold)}
+
+/* Hoạt động: 1 bài nổi bật (ảnh trái, chữ phải) + thẻ bên dưới (theo mẫu tham khảo) */
+.ax{display:grid;gap:clamp(16px,2vw,24px)}
+.ax-main,.ax-card{background:#FFF6DC;border:1px solid rgba(212,160,23,.28);overflow:hidden}
+.ax figure{margin:0;overflow:hidden}
+.ax img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.ax article:hover img{transform:scale(1.04)}
+.ax-main{display:grid;grid-template-columns:1fr 1fr}
+.ax-main figure{aspect-ratio:4/3}
+.ax-main .ax-body{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.ax-meta{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:13px;color:var(--t2)}
+.ax-meta b{font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-deep)}
+.ax-meta i{width:4px;height:4px;border-radius:50%;background:var(--ink)}
+.ax-main h3{font:500 clamp(24px,2.4vw,34px)/1.25 var(--font-head);margin:0 0 28px;color:var(--ink)}
+.ax-btn{border-radius:99px}
+.ax-row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,24px)}
+.ax-card{display:flex;flex-direction:column}
+.ax-card figure{aspect-ratio:16/9}
+.ax-card .ax-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.ax-card h3{font:500 20px/1.35 var(--font-head);margin:0 0 18px;color:var(--ink)}
+.ax-more{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding-bottom:3px;border-bottom:1px solid var(--ink);font-size:14px;font-weight:600;color:var(--ink);text-decoration:none}
+.ax-more .ic{width:14px;height:14px;transition:transform .3s var(--ease)}
+.ax-more:hover .ic{transform:translateX(3px)}
+@media (max-width:860px){.ax-main{grid-template-columns:1fr}.ax-main figure{aspect-ratio:16/9}}
+@media (max-width:640px){.ax-row{grid-template-columns:1fr}}
+
+/* Đặt lịch: gọn, tinh tế */
+.p2o1b .o4-book-grid{grid-template-columns:1fr 1.05fr;align-items:center}
+.p2o1b .o4-book-info>p:not(.o4-lab){margin-bottom:0}
+.p2o1b .o4-contact{grid-template-columns:1fr;gap:0;margin-top:32px;border-top:1px solid var(--line)}
+.p2o1b .o4-contact li{align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.p2o1b .o4-contact li>span{width:40px;height:40px;background:none;border:1px solid rgba(212,160,23,.55)}
+.p2o1b .o4-contact .ic{width:17px;height:17px;color:var(--gold-deep)}
+.p2o1b .o4-contact small{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.p2o1b .o4-contact a{text-decoration:none;font-weight:500}.p2o1b .o4-contact a:hover{color:var(--teal)}
+.p2o1b .o4-contact .sep{margin:0 8px;color:var(--t3)}
+.p2o1b .o4-form{border-top:0;border:1px solid var(--line);border-radius:4px;box-shadow:0 24px 50px -32px rgba(31,59,62,.3);gap:18px;padding:clamp(28px,3vw,40px)}
+.p2o1b .o4-form label{font-size:13px;font-weight:500;color:var(--t2)}
+.p2o1b .o4-form input,.p2o1b .o4-form select,.p2o1b .o4-form textarea{background:#fff;border:1px solid rgba(31,59,62,.16);border-radius:4px;padding:11px 14px;transition:border-color .2s}
+.p2o1b .o4-form input:hover,.p2o1b .o4-form select:hover,.p2o1b .o4-form textarea:hover{border-color:rgba(31,59,62,.35)}
+.p2o1b .o4-form .btn{border-radius:4px;margin-top:4px}
+@media (max-width:860px){.p2o1b .o4-book-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.p2o1b .o4-contact .sep{margin:0 6px}}
+@font-face{font-family:'Lexend';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/Lexend-normal-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:'Lexend';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/Lexend-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Lexend';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/Lexend-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* Đặt lịch: nền ảnh tối, chữ trắng, form ô trong suốt (theo mẫu); nội dung font Lexend, tiêu đề serif */
+.p2o1b .bx{position:relative;overflow:hidden;background:var(--ink);color:#fff;font-family:'Lexend',system-ui,sans-serif}
+.bx-bg{position:absolute;inset:0;z-index:0}
+.bx-bg img{width:100%;height:100%;object-fit:cover;filter:blur(3px) grayscale(.4);transform:scale(1.05)}
+.bx-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,30,32,.92),rgba(16,30,32,.8))}
+.p2o1b .bx .o4-book-grid{position:relative;z-index:1}
+.p2o1b .bx h2{color:#fff;font-family:var(--font-head)}
+.p2o1b .bx h2 em{color:#fff!important}
+.p2o1b .bx .o4-lab{color:var(--gold)}
+.p2o1b .bx .o4-book-info>p:not(.o4-lab){color:rgba(255,255,255,.86);font-size:15px;font-weight:300}
+.p2o1b .bx .o4-contact{border-top:0;margin-top:28px}
+.p2o1b .bx .o4-contact li{border-bottom:0;padding:12px 0}
+.p2o1b .bx .o4-contact li>span{width:44px;height:44px;background:#fff;border:0}
+.p2o1b .bx .o4-contact .ic{color:var(--teal)}
+.p2o1b .bx .o4-contact small{text-transform:none;letter-spacing:0;font-size:15px;font-weight:500;color:#fff}
+.p2o1b .bx .o4-contact div{font-size:14px;color:rgba(255,255,255,.82)}
+.p2o1b .bx .o4-contact a{color:rgba(255,255,255,.92);font-weight:400}.p2o1b .bx .o4-contact a:hover{color:var(--gold)}
+.p2o1b .bx .o4-contact .sep{color:rgba(255,255,255,.5)}
+.p2o1b .bx .o4-form{background:none;border:0;box-shadow:none;padding:0;gap:20px;font-family:'Lexend',system-ui,sans-serif}
+.p2o1b .bx .o4-form .row2{gap:20px}
+.p2o1b .bx .o4-form input,.p2o1b .bx .o4-form select,.p2o1b .bx .o4-form textarea{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:0;color:#fff;font-family:inherit;font-size:14px;padding:13px 16px}
+.p2o1b .bx .o4-form select option{color:var(--ink)}
+.p2o1b .bx .o4-form ::placeholder{color:rgba(255,255,255,.6)}
+.p2o1b .bx .o4-form input:focus,.p2o1b .bx .o4-form select:focus,.p2o1b .bx .o4-form textarea:focus{outline:0;border-color:var(--gold);background:rgba(255,255,255,.14)}
+.p2o1b .bx .o4-form textarea{min-height:130px}
+.p2o1b .bx .o4-form .btn{justify-self:start;width:auto;border-radius:0;font-family:inherit;font-weight:600;padding-inline:28px}
+.p2o1b .bx .o4-form .err{color:#ffb4a8}
+.p2o1b .bx .form-ok{color:var(--gold)}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Quy trình: đầu mục căn trái + nút bên phải, 4 cột có vạch ngăn, vạch vàng cuối (theo mẫu) */
+.p2o1 .px{background:#FFF6DC;padding-block:clamp(56px,7vw,96px)}
+.px-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,48px)}
+.px-lab{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep)}
+.px-lab i{width:6px;height:6px;background:var(--gold-deep);transform:rotate(45deg)}
+.p2o1 .px h2{margin:0;max-width:640px}
+.px-btn{border-radius:99px}
+.px-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.px-list li{padding:0 clamp(16px,2vw,28px)}
+.px-list li:first-child{padding-left:0}
+.px-list li+li{border-left:1px solid rgba(212,160,23,.35)}
+.px-no{margin:0 0 12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep)}
+.px-list h3{font:500 clamp(20px,1.8vw,24px)/1.3 var(--font-head);margin:0 0 12px;color:var(--ink)}
+.px-list li>p:last-child{margin:0;font-size:14.5px;line-height:1.7;color:var(--t2)}
+.px-line{position:relative;display:block;height:1px;margin-top:clamp(36px,4vw,52px);background:var(--gold-deep)}
+.px-line::before,.px-line::after{content:"";position:absolute;top:-2px;width:5px;height:5px;background:var(--gold-deep);transform:rotate(45deg)}
+.px-line::before{left:0}.px-line::after{right:0}
+@media (max-width:1024px){.px-list{grid-template-columns:1fr 1fr;row-gap:32px}.px-list li:nth-child(3){padding-left:0;border-left:0}}
+@media (max-width:600px){.px-list{grid-template-columns:1fr;row-gap:0}.px-list li,.px-list li+li{padding:20px 0;border-left:0;border-top:1px solid rgba(212,160,23,.35)}.px-list li:first-child{border-top:0;padding-top:0}}
+
+/* Nội dung toàn trang dùng Lexend (tiêu đề vẫn serif) */
+:root{--font-body:'Lexend',system-ui,-apple-system,'Segoe UI',sans-serif}
+
+/* Dịch vụ: gọn hơn – tên nhóm nằm trên ảnh, danh sách font thường, link xem thêm */
+.svc2-card{position:relative;border-top:0;border-radius:6px;overflow:hidden;box-shadow:0 2px 4px rgba(31,59,62,.06),0 20px 40px -26px rgba(31,59,62,.35);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.svc2-card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(31,59,62,.06),0 28px 50px -26px rgba(31,59,62,.45)}
+.svc2-card figure{position:relative;aspect-ratio:16/10}
+.svc2-card figure img{transition:transform .8s var(--ease)}
+.svc2-card:hover figure img{transform:scale(1.05)}
+.svc2-card figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,59,62,0) 35%,rgba(20,38,40,.88))}
+.svc2-card .svc2-tag{position:absolute;left:0;right:0;bottom:0;z-index:1;margin:0;padding:20px 24px;display:flex;align-items:center;gap:12px;font:500 clamp(21px,1.8vw,25px)/1.2 var(--font-head);color:#fff}
+.svc2-card .svc2-tag .ic{flex:none;box-sizing:border-box;width:38px;height:38px;padding:9px;border-radius:50%;background:var(--gold);color:var(--ink)}
+.svc2-body{padding:8px 24px 24px}
+.svc2-list{border-top:0;margin:0 0 20px}
+.svc2-list li:last-child{border-bottom:0}
+.svc2-list a{padding:14px 0;font-size:13.5px;line-height:1.55;font-family:var(--font-body)}
+.svc2-list b{font:600 15px/1.4 var(--font-body);margin-bottom:3px}
+.svc2-list .ic{width:16px;height:16px;flex:none}
+.svc2-more{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:99px;background:var(--ink);color:#fff;font:500 14px/1 var(--font-body);text-decoration:none;transition:background-color .2s}
+.svc2-more:hover{background:var(--teal)}
+.svc2-more::after{content:"\203A";font-size:18px;line-height:1;color:var(--gold)}
+
+@media (min-width:761px){
+.svc2-grid{grid-template-columns:1fr 1fr;grid-template-rows:none}
+.svc2-card:first-child{grid-row:auto}
+.svc2-card:last-child{grid-column:1/-1;flex-direction:row}
+.svc2-card:last-child figure{flex:0 0 50%;aspect-ratio:auto;min-height:240px}
+.svc2-card:last-child .svc2-body{padding:16px 28px 24px;justify-content:center}
+.svc2-card:last-child .svc2-list{margin-bottom:20px}
+.svc2-card:last-child .svc2-more{margin-top:0}
+}
+@media (min-width:761px) and (max-width:1024px){.svc2-grid{grid-template-columns:1fr 1fr}.svc2-card:last-child{grid-column:1/-1}}
+</style>
 </head>
-<body class="pg-home">
+<body>
 <a class="skip" href="#noidung">Bỏ qua, tới nội dung</a>
 
-<!--SVG-->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="i-invest" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></symbol>
-    <symbol id="i-biz" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18M11 13v2h2v-2"/></symbol>
-    <symbol id="i-land" viewBox="0 0 24 24"><path d="M2 19l6-10 4 6 3-4 7 8zM2 21h20M16 6a2 2 0 100-4 2 2 0 000 4"/></symbol>
-    <symbol id="i-tax" viewBox="0 0 24 24"><path d="M5 2h14v20H5zM8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></symbol>
-    <symbol id="i-permit" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM7 11a2 2 0 104 0 2 2 0 00-4 0M6 16c.6-2 5.4-2 6 0M14 9h4M14 12h4M14 15h2"/></symbol>
-    <symbol id="i-people" viewBox="0 0 24 24"><path d="M9 11a4 4 0 100-8 4 4 0 000 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 3.5a4 4 0 010 7.5M18 14.5c2.4.8 4 3 4 6.5"/></symbol>
-    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 6a3 3 0 005 0zM20 7l-2.5 6a3 3 0 005 0zM12 3l-1 1h2z"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5zM8.5 12l2.5 2.5 4.5-5"/></symbol>
-    <symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 22a10 10 0 100-20 10 10 0 000 20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></symbol>
-    <symbol id="i-pillar" viewBox="0 0 24 24"><path d="M3 9h18L12 3zM5 9v10M9.7 9v10M14.3 9v10M19 9v10M3 21h18"/></symbol>
-    <symbol id="i-gavel" viewBox="0 0 24 24"><path d="M14.5 3.5l6 6M11 7l6 6M12.75 5.25l-3.5 3.5M15.25 7.75l-3.5 3.5M12.5 12L4 20.5M3 21h9"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 016.5 2H20v17H6.5A2.5 2.5 0 004 21.5zM4 21.5A2.5 2.5 0 016.5 19H20M9 7h7M9 11h5"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-invest" viewBox="0 0 256 256"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM200,192H56a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v76.69l34.34-34.35a8,8,0,0,1,11.32,0L128,132.69,172.69,88H144a8,8,0,0,1,0-16h48a8,8,0,0,1,8,8v48a8,8,0,0,1-16,0V99.31l-50.34,50.35a8,8,0,0,1-11.32,0L104,131.31l-40,40V176H200a8,8,0,0,1,0,16Z"/></symbol>
+    <symbol id="i-biz" viewBox="0 0 256 256"><path d="M152,112a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,112Zm80-40V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V72A16,16,0,0,1,40,56H80V48a24,24,0,0,1,24-24h48a24,24,0,0,1,24,24v8h40A16,16,0,0,1,232,72ZM96,56h64V48a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8Zm120,57.61V72H40v41.61A184,184,0,0,0,128,136,184,184,0,0,0,216,113.61Z"/></symbol>
+    <symbol id="i-land" viewBox="0 0 256 256"><path d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM96,176a8,8,0,0,0-1.94.24L40,189.75V62.25L95.07,48.48l.93.46Zm120,17.75-55.07,13.77-.93-.46V80a8,8,0,0,0,1.94-.23L216,66.25Z"/></symbol>
+    <symbol id="i-tax" viewBox="0 0 256 256"><path d="M200,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V40A16,16,0,0,0,200,24ZM88,200a12,12,0,1,1,12-12A12,12,0,0,1,88,200Zm0-40a12,12,0,1,1,12-12A12,12,0,0,1,88,160Zm40,40a12,12,0,1,1,12-12A12,12,0,0,1,128,200Zm0-40a12,12,0,1,1,12-12A12,12,0,0,1,128,160Zm40,40a12,12,0,1,1,12-12A12,12,0,0,1,168,200Zm0-40a12,12,0,1,1,12-12A12,12,0,0,1,168,160Zm16-56a8,8,0,0,1-8,8H80a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8h96a8,8,0,0,1,8,8Z"/></symbol>
+    <symbol id="i-permit" viewBox="0 0 256 256"><path d="M112,120a16,16,0,1,1-16-16A16,16,0,0,1,112,120ZM232,56V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56ZM135.75,166a39.76,39.76,0,0,0-17.19-23.34,32,32,0,1,0-45.12,0A39.84,39.84,0,0,0,56.25,166a8,8,0,0,0,15.5,4c2.64-10.25,13.06-18,24.25-18s21.62,7.73,24.25,18a8,8,0,1,0,15.5-4ZM200,144a8,8,0,0,0-8-8H152a8,8,0,0,0,0,16h40A8,8,0,0,0,200,144Zm0-32a8,8,0,0,0-8-8H152a8,8,0,0,0,0,16h40A8,8,0,0,0,200,112Z"/></symbol>
+    <symbol id="i-people" viewBox="0 0 256 256"><path d="M164.47,195.63a8,8,0,0,1-6.7,12.37H10.23a8,8,0,0,1-6.7-12.37,95.83,95.83,0,0,1,47.22-37.71,60,60,0,1,1,66.5,0A95.83,95.83,0,0,1,164.47,195.63Zm87.91-.15a95.87,95.87,0,0,0-47.13-37.56A60,60,0,0,0,144.7,54.59a4,4,0,0,0-1.33,6A75.83,75.83,0,0,1,147,150.53a4,4,0,0,0,1.07,5.53,112.32,112.32,0,0,1,29.85,30.83,23.92,23.92,0,0,1,3.65,16.47,4,4,0,0,0,3.95,4.64h60.3a8,8,0,0,0,7.73-5.93A8.22,8.22,0,0,0,252.38,195.48Z"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 256 256"><path d="M239.43,133l-32-80A8,8,0,0,0,200,48a8.27,8.27,0,0,0-1.73.21L136,62V40a8,8,0,0,0-16,0V65.58L54.27,80.21A8,8,0,0,0,48.57,85l-32,80a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133Zm-160,35H32.62L56,109.54Zm97.24-32L200,77.54,223.38,136Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 256 256"><path d="M208,40H48A16,16,0,0,0,32,56v56c0,52.72,25.52,84.67,46.93,102.19,23.06,18.86,46,25.26,47,25.53a8,8,0,0,0,4.2,0c1-.27,23.91-6.67,47-25.53C198.48,196.67,224,164.72,224,112V56A16,16,0,0,0,208,40Zm-34.32,69.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm88,104a87.62,87.62,0,0,1-6.4,32.94l-44.7-27.49a15.92,15.92,0,0,0-6.24-2.23l-22.82-3.08a16.11,16.11,0,0,0-16,7.86h-8.72l-3.8-7.86a15.91,15.91,0,0,0-11-8.67l-8-1.73L96.14,104h16.71a16.06,16.06,0,0,0,7.73-2l12.25-6.76a16.62,16.62,0,0,0,3-2.14l26.91-24.34A15.93,15.93,0,0,0,166,49.1l-.36-.65A88.11,88.11,0,0,1,216,128ZM40,128a87.53,87.53,0,0,1,8.54-37.8l11.34,30.27a16,16,0,0,0,11.62,10l21.43,4.61L96.74,143a16.09,16.09,0,0,0,14.4,9h1.48l-7.23,16.23a16,16,0,0,0,2.86,17.37l.14.14L128,205.94l-1.94,10A88.11,88.11,0,0,1,40,128Z"/></symbol>
+    <symbol id="i-pillar" viewBox="0 0 256 256"><path d="M248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16H240A8,8,0,0,1,248,208ZM16.3,98.18a8,8,0,0,1,3.51-9l104-64a8,8,0,0,1,8.38,0l104,64A8,8,0,0,1,232,104H208v64h16a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H48V104H24A8,8,0,0,1,16.3,98.18ZM144,160a8,8,0,0,0,16,0V112a8,8,0,0,0-16,0Zm-48,0a8,8,0,0,0,16,0V112a8,8,0,0,0-16,0Z"/></symbol>
+    <symbol id="i-gavel" viewBox="0 0 256 256"><path d="M52.69,99.31a16,16,0,0,1,0-22.63l64-64a16,16,0,0,1,22.63,22.63l-64,64a16,16,0,0,1-22.63,0Zm190.63,17.37a16,16,0,0,0-22.63,0l-64,64a16,16,0,0,0,0,22.63h0a16,16,0,0,0,22.63,0l64-64A16,16,0,0,0,243.32,116.68Zm-35.11-15.8L155.12,47.79a4,4,0,0,0-5.66,0L87.8,109.45a4,4,0,0,0,0,5.66L103,130.34,28.69,204.69a16,16,0,0,0,22.62,22.62L125.66,153l15.23,15.23a4,4,0,0,0,5.66,0l61.66-61.66A4,4,0,0,0,208.21,100.88Z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 256 256"><path d="M232,48H168a32,32,0,0,0-32,32v87.73a8.17,8.17,0,0,1-7.47,8.25,8,8,0,0,1-8.53-8V80A32,32,0,0,0,88,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,23.94,7.9,7.9,0,0,0,5.12,7.55A8,8,0,0,0,136,232a24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM208,168H168.27a8.17,8.17,0,0,1-8.25-7.47,8,8,0,0,1,8-8.53h39.73a8.17,8.17,0,0,1,8.25,7.47A8,8,0,0,1,208,168Zm0-32H168.27a8.17,8.17,0,0,1-8.25-7.47,8,8,0,0,1,8-8.53h39.73a8.17,8.17,0,0,1,8.25,7.47A8,8,0,0,1,208,136Zm0-32H168.27A8.17,8.17,0,0,1,160,96.53,8,8,0,0,1,168,88h39.73A8.17,8.17,0,0,1,216,95.47,8,8,0,0,1,208,104Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 256 256"><path d="M231.88,175.08A56.26,56.26,0,0,1,176,224C96.6,224,32,159.4,32,80A56.26,56.26,0,0,1,80.92,24.12a16,16,0,0,1,16.62,9.52l21.12,47.15,0,.12A16,16,0,0,1,117.39,96c-.18.27-.37.52-.57.77L96,121.45c7.49,15.22,23.41,31,38.83,38.51l24.34-20.71a8.12,8.12,0,0,1,.75-.56,16,16,0,0,1,15.17-1.4l.13.06,47.11,21.11A16,16,0,0,1,231.88,175.08Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-8,144H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 256 256"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,56a32,32,0,1,1-32,32A32,32,0,0,1,128,72Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm56,112H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48a8,8,0,0,1,0,16Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 256 256"><path d="M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z"/></symbol>
     <!-- Dấu riêng: con dấu mặt trời lấy từ logo NVC -->
     <symbol id="seal" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="12" r="4"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3.8v2.4M12 17.8v2.4M3.8 12h2.4M17.8 12h2.4M6.2 6.2l1.7 1.7M16.1 16.1l1.7 1.7M6.2 17.8l1.7-1.7M16.1 7.9l1.7-1.7"/></g></symbol>
-<symbol id="s-invest" viewBox="0 0 24 24"><rect x="3" y="13" width="4.5" height="8" rx="1.6"/><rect x="9.75" y="8.5" width="4.5" height="12.5" rx="1.6"/><rect x="16.5" y="3" width="4.5" height="18" rx="1.6"/></symbol><symbol id="s-biz" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M9 2.5h6A2.5 2.5 0 0 1 17.5 5v1.5H20A2.5 2.5 0 0 1 22.5 9v3h-21V9A2.5 2.5 0 0 1 4 6.5h2.5V5A2.5 2.5 0 0 1 9 2.5zm0 2V6.5h6V4.5z"/><path d="M1.5 14H10v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1h8.5v4.5A2.5 2.5 0 0 1 20 21H4a2.5 2.5 0 0 1-2.5-2.5z"/></symbol><symbol id="s-scale" viewBox="0 0 24 24"><path d="M11 2.5h2v2.3l6 1.5.3-.1.6 1.9-.9.3 3 6.6a4 4 0 0 1-8 0l2.8-6.2L13 7.8V19h4.5v2.5h-11V19H11V7.8L7.2 8.8 10 15a4 4 0 0 1-8 0l3-6.6-.9-.3.6-1.9.3.1 6-1.5zM6 10.6 4.1 15h3.8zm12 0L16.1 15h3.8z"/></symbol><symbol id="s-office" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 2h10a1.5 1.5 0 0 1 1.5 1.5V9H19a1.5 1.5 0 0 1 1.5 1.5V20H22v2H2v-2h1.5V3.5A1.5 1.5 0 0 1 5 2zm2 3.5v2.5h2.5V5.5zm4 0v2.5h2.5V5.5zm-4 4.5v2.5h2.5V10zm4 0v2.5h2.5V10zm-4 4.5V17h2.5v-2.5zm4 0V17h2.5v-2.5zm5.5-2V15H19v-2.5zm0 4V19H19v-2.5z"/></symbol><symbol id="s-book" viewBox="0 0 24 24"><path d="M6.5 2H19a1.5 1.5 0 0 1 1.5 1.5V17H6.75a1.5 1.5 0 0 0 0 3H20.5v2H6.75A3.75 3.75 0 0 1 3 18.25V5.5A3.5 3.5 0 0 1 6.5 2z"/></symbol><symbol id="s-tax" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h8l6.5 6.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm1.9 15.7 1.4 1.4 7-7-1.4-1.4zM9.5 13a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5zm5.5 6a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5z"/></symbol><symbol id="s-land" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5a7.5 7.5 0 0 1 7.5 7.5c0 5.3-7.5 13.5-7.5 13.5S4.5 14.3 4.5 9A7.5 7.5 0 0 1 12 1.5zm0 4.75a2.75 2.75 0 1 0 0 5.5 2.75 2.75 0 0 0 0-5.5z"/></symbol><symbol id="s-gavel" viewBox="0 0 24 24"><path d="m13.6 1.9 6.5 6.5-2.4 2.4-1.2-1.2-3.7 3.7 1.2 1.2-2.4 2.4L5.1 10.4l2.4-2.4 1.2 1.2 3.7-3.7-1.2-1.2zM9.4 14.9l1.7 1.7-6.3 6.3a1.2 1.2 0 0 1-1.7-1.7zM13 19.5h9V22h-9z"/></symbol><symbol id="s-shield" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5 20.5 5v6.2c0 5.2-3.6 9.7-8.5 11.3-4.9-1.6-8.5-6.1-8.5-11.3V5zm-1.1 13.4 6-6-1.6-1.6-4.4 4.4-2.3-2.3-1.6 1.6z"/></symbol><symbol id="s-globe" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 1 0 21 10.5 10.5 0 0 1 0-21zM9.6 4.1A8.5 8.5 0 0 0 3.6 11h3.9c.1-2.6.8-5 2.1-6.9zm4.8 0c1.3 1.9 2 4.3 2.1 6.9h3.9a8.5 8.5 0 0 0-6-6.9zM12 4.3c-1.3 1.7-2.3 4-2.5 6.7h5c-.2-2.7-1.2-5-2.5-6.7zM3.6 13a8.5 8.5 0 0 0 6 6.9c-1.3-1.9-2-4.3-2.1-6.9zm5.9 0c.2 2.7 1.2 5 2.5 6.7 1.3-1.7 2.3-4 2.5-6.7zm7 0c-.1 2.6-.8 5-2.1 6.9a8.5 8.5 0 0 0 6-6.9z"/></symbol>
   </defs>
 </svg>
-<!--/SVG-->
 
-<!--HDR-->
+<!-- 2 cột trụ đá thật cố định hai bên màn hình (Option 1, màn hình rộng) -->
+<div class="side-cols" aria-hidden="true">
+  <div class="col col-l"><picture><source srcset="assets/img/stock/cot-dau.webp?v=2" type="image/webp"><img src="assets/img/stock/cot-dau.png?v=2" width="534" height="390" alt=""></picture><span class="shaft"></span><picture><source srcset="assets/img/stock/cot-chan.webp?v=2" type="image/webp"><img src="assets/img/stock/cot-chan.png?v=2" width="534" height="227" alt=""></picture></div>
+  <div class="col col-r"><picture><source srcset="assets/img/stock/cot-dau.webp?v=2" type="image/webp"><img src="assets/img/stock/cot-dau.png?v=2" width="534" height="390" alt=""></picture><span class="shaft"></span><picture><source srcset="assets/img/stock/cot-chan.webp?v=2" type="image/webp"><img src="assets/img/stock/cot-chan.png?v=2" width="534" height="227" alt=""></picture></div>
+</div>
+
 <header class="hdr">
   <div class="wrap hdr-bar">
-    <a class="brand" href="index.html" aria-label="NVC Law Firm – về trang chủ">
+    <a class="brand" href="#top" aria-label="NVC Law Firm – về đầu trang">
       <picture><source srcset="assets/img/logo-nvc.webp" type="image/webp"><img src="assets/img/logo-nvc.png" width="40" height="40" alt=""></picture>
       <span><strong>NVC Law Firm</strong><small>Công ty Luật Quốc tế</small></span>
     </a>
@@ -60,149 +331,181 @@
       <a href="tuyen-dung.html">Tuyển dụng</a>
       <a href="lien-he.html">Liên hệ</a>
     </nav>
-    <a class="btn btn-gold hdr-cta" href="lien-he.html">Đặt lịch tư vấn</a>
+    <a class="btn btn-gold hdr-cta" href="#dat-lich">Đặt lịch tư vấn</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Mở menu"><span></span><span></span></button>
   </div>
 </header>
-<!--/HDR-->
 
 <main id="noidung">
 
-<!-- ===== Option 4: cover cuộn xuyên hành lang → mở cửa → phòng xử án (chỉ hiện khi data-op="4") ===== -->
-<section class="c4" id="c4" aria-label="Giới thiệu NVC Law Firm">
-  <div class="c4-pin" id="c4Pin">
-    <div class="c4-stage" aria-hidden="true">
-      <div class="c4-ly" data-d="10"><div class="c4-dbox c4-hole"><img src="assets/img/cover4/web/toa-an-sm.webp" alt="" width="1400" height="788"><span class="c4-hole-glow"></span></div></div>
-      <div class="c4-ly" data-d="10"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/img/cover4/web/nen-doc.webp"><source media="(max-width:900px)" srcset="assets/img/cover4/web/nen-sm.webp"><img class="c4-img" src="assets/img/cover4/web/nen.webp" width="2400" height="1351" alt="" fetchpriority="high"></picture></div>
-      <div class="c4-ly" data-d="10">
-        <div class="c4-dbox c4-doors">
-          <div class="c4-leaf c4-leaf--l"><img src="assets/img/cover4/web/cua-trai.webp" width="543" height="1448" alt=""></div>
-          <div class="c4-leaf c4-leaf--r"><img src="assets/img/cover4/web/cua-phai.webp" width="543" height="1448" alt=""></div>
-          <picture class="c4-dcu"><source media="(max-aspect-ratio:1/1)" srcset="assets/img/cover4/web/cua-cu-doc.webp"><img src="assets/img/cover4/web/cua-cu.webp" width="388" height="492" alt=""></picture>
-        </div>
-      </div>
-      <div class="c4-ly" data-d="7.2"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/img/cover4/web/cot-xa-doc.webp"><source media="(max-width:900px)" srcset="assets/img/cover4/web/cot-xa-sm.webp"><img class="c4-img" src="assets/img/cover4/web/cot-xa.webp" width="2400" height="1351" alt=""></picture></div>
-      <div class="c4-ly" data-d="5.2"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/img/cover4/web/cot-3-doc.webp"><source media="(max-width:900px)" srcset="assets/img/cover4/web/cot-3-sm.webp"><img class="c4-img" src="assets/img/cover4/web/cot-3.webp" width="2400" height="1351" alt=""></picture></div>
-      <div class="c4-ly" data-d="4.1"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/img/cover4/web/cot-2-doc.webp"><source media="(max-width:900px)" srcset="assets/img/cover4/web/cot-2-sm.webp"><img class="c4-img" src="assets/img/cover4/web/cot-2.webp" width="2400" height="1351" alt=""></picture></div>
-      <div class="c4-ly" data-d="3"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/img/cover4/web/cot-1-doc.webp"><source media="(max-width:900px)" srcset="assets/img/cover4/web/cot-1-sm.webp"><img class="c4-img" src="assets/img/cover4/web/cot-1.webp" width="2400" height="1351" alt=""></picture></div>
+
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <picture><source srcset="assets/img/stock/hang-cot.webp" type="image/webp"><img src="assets/img/stock/hang-cot.jpg" width="1400" height="1867" alt=""></picture>
+  </div>
+  <div class="wrap hero-in enter">
+    <p class="label label-light">Công ty Luật TNHH MTV Quốc tế NVC · Huế</p>
+    <h1>Kỳ vọng của bạn là mục tiêu của chúng tôi</h1>
+    <p class="hero-lead">Hơn 20 năm tư vấn pháp lý cho nhà đầu tư trong nước và nước ngoài tại Việt Nam, từ Giấy chứng nhận đăng ký đầu tư đến thành lập và vận hành doanh nghiệp.</p>
+    <div class="btns">
+      <a class="btn btn-gold" href="#dat-lich">Đặt lịch tư vấn <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-outline" href="#linh-vuc">Xem lĩnh vực</a>
     </div>
-    <div class="c4-rays" aria-hidden="true"></div>
-    <canvas class="c4-dust" aria-hidden="true"></canvas>
-    <div class="c4-court" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/img/cover4/web/toa-an-sm.webp"><img src="assets/img/cover4/web/toa-an.webp" width="2400" height="1351" alt="" loading="lazy"></picture></div>
-    <div class="c4-flash" aria-hidden="true"></div>
-    <div class="c4-top" aria-hidden="true"></div>
-    <div class="c4-veil">
-      <div class="c4-veil-in">
-        <img class="c4-logo" src="assets/img/cover4/web/logo.webp" width="480" height="481" alt="NVC Law Firm">
-        <h1 class="c4-name">Công ty Luật TNHH MTV Quốc tế NVC</h1>
-        <div class="c4-btns">
-          <a class="btn btn-gold" href="lien-he.html">Đặt lịch tư vấn <svg class="ic"><use href="#i-arrow"/></svg></a>
-          <a class="btn c4-btn-call" href="tel:+84943957779">Gọi 0943 957 779</a>
-        </div>
-      </div>
-    </div>
-    <p class="c4-slogan"><img class="c4-emblem" src="assets/img/cover4/web/icon-nguyet-que.webp" width="320" height="295" alt=""><span>Kỳ vọng của bạn</span><span>là mục tiêu của chúng tôi</span></p>
-    <div class="c4-hint" aria-hidden="true"><span></span>Cuộn để bước vào</div>
-    <a class="c4-skip" href="#linh-vuc">Bỏ qua <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="hero-bar">
+    <div class="meander" aria-hidden="true"></div>
+    <ul class="wrap hero-feats">
+      <li><svg class="ic"><use href="#i-scale"/></svg><div><strong>Hơn 20 năm</strong><span>tư vấn đầu tư và doanh nghiệp</span></div></li>
+      <li><svg class="ic"><use href="#i-globe"/></svg><div><strong>Việt Nam – Nhật Bản</strong><span>Huế, Aichi, Tokyo, Yamanashi</span></div></li>
+      <li><svg class="ic"><use href="#i-shield"/></svg><div><strong>Uy tín, chính trực, tận tâm</strong><span>giá trị cốt lõi của NVC</span></div></li>
+    </ul>
   </div>
 </section>
 
-<div class="o4">
-  <div class="meander o4-mz o4-mz--lg" aria-hidden="true"></div>
-
-  <section class="o4-about" data-anchor="gioi-thieu" aria-labelledby="o4-about-h">
+<div class="p2o1">
+  <section class="o4-about" id="gioi-thieu" aria-labelledby="p2-o4-about-h">
     <div class="wrap o4-about-grid">
-      <figure class="o4-about-fig rv"><picture><source srcset="assets/img/stock/nu-than-cong-ly.webp" type="image/webp"><img src="assets/img/stock/nu-than-cong-ly.jpg" width="1800" height="1200" loading="lazy" alt="Tượng Nữ thần Công lý cầm cán cân"></picture></figure>
-      <div class="o4-about-txt rv">
+      <figure class="o4-about-fig"><picture><source srcset="assets/img/stock/nu-than-cong-ly.webp" type="image/webp"><img src="assets/img/stock/nu-than-cong-ly.jpg" width="1800" height="1200" loading="lazy" alt="Tượng Nữ thần Công lý cầm cán cân"></picture></figure>
+      <div class="o4-about-txt">
         <p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Về chúng tôi</p>
-        <h2 id="o4-about-h">Cầu nối pháp lý <em>an toàn và hiệu quả</em></h2>
+        <h2 id="p2-o4-about-h">Cầu nối pháp lý <em>an toàn và hiệu quả</em></h2>
         <p>Được sáng lập và hình thành trong khoảng thời gian đất nước chuyển mình với nhiều đổi mới, chính lợi thế này giúp NVC hiểu rõ về nhiều lĩnh vực đầu tư. NVC mang đến sự hỗ trợ toàn diện về luật pháp cho doanh nghiệp và người lao động nước ngoài làm việc tại Việt Nam.</p>
         <dl class="o4-stats">
-          <div><dt><b data-count="20">20</b>+</dt><dd>Năm tư vấn đầu tư</dd></div>
-          <div><dt><b data-count="4">4</b></dt><dd>Văn phòng Việt Nam – Nhật Bản</dd></div>
-          <div><dt><b data-count="6">6</b></dt><dd>Lĩnh vực tư vấn</dd></div>
+          <div><dt><b>20</b>+</dt><dd>Năm tư vấn đầu tư</dd></div>
+          <div><dt><b>4</b></dt><dd>Văn phòng Việt Nam – Nhật Bản</dd></div>
+          <div><dt><b>6</b></dt><dd>Lĩnh vực tư vấn</dd></div>
         </dl>
         <div class="o4-about-cta"><a class="btn o4-btn" href="lien-he.html">Liên hệ tư vấn</a><p>Huế · Aichi · Tokyo · Yamanashi</p></div>
       </div>
     </div>
   </section>
 
-  <section class="o4-values" aria-labelledby="o4-values-h">
+  <section class="o4-values" aria-labelledby="p2-o4-values-h">
     <div class="wrap">
-      <div class="o4-head o4-head--c rv"><p class="o4-lab o4-lab--l"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Giá trị cốt lõi</p><h2 id="o4-values-h">Vì sao chọn <em>NVC</em></h2></div>
+      <div class="o4-head o4-head--c"><p class="o4-lab o4-lab--l"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Giá trị cốt lõi</p><h2 id="p2-o4-values-h">Vì sao chọn <em>NVC</em></h2></div>
       <div class="o4-values-grid o4-values-grid--4">
-        <article class="rv"><svg class="ic"><use href="#i-people"/></svg><h3>Đội ngũ kinh nghiệm</h3><p>Với hơn 20 năm kinh nghiệm trong lĩnh vực tư vấn đầu tư, NVC có đội ngũ tư vấn pháp lý là các luật sư danh tiếng được quốc tế công nhận.</p></article>
-        <article class="rv"><svg class="ic"><use href="#i-shield"/></svg><h3>Nguyên tắc minh bạch</h3><p>Quy trình làm việc rõ ràng, minh bạch là nguyên tắc bất khả xâm phạm của NVC.</p></article>
-        <article class="rv"><svg class="ic"><use href="#i-scale"/></svg><h3>Hoàn trả 100% chi phí</h3><p>NVC cam kết hoàn trả 100% chi phí nếu không hoàn thành hồ sơ.</p></article>
-        <article class="rv"><svg class="ic"><use href="#i-pillar"/></svg><h3>Tất cả trong một</h3><p>Từ việc xin giấy phép đầu tư, thành lập công ty, mở văn phòng đại diện đến xử lý các vấn đề pháp lý phát sinh và xin giấy phép làm việc cho người nước ngoài tại Việt Nam.</p></article>
+        <article><svg class="ic"><use href="#i-people"/></svg><h3>Đội ngũ kinh nghiệm</h3><p>Với hơn 20 năm kinh nghiệm trong lĩnh vực tư vấn đầu tư, NVC có đội ngũ tư vấn pháp lý là các luật sư danh tiếng được quốc tế công nhận.</p></article>
+        <article><svg class="ic"><use href="#i-shield"/></svg><h3>Nguyên tắc minh bạch</h3><p>Quy trình làm việc rõ ràng, minh bạch là nguyên tắc bất khả xâm phạm của NVC.</p></article>
+        <article><svg class="ic"><use href="#i-scale"/></svg><h3>Hoàn trả 100% chi phí</h3><p>NVC cam kết hoàn trả 100% chi phí nếu không hoàn thành hồ sơ.</p></article>
+        <article><svg class="ic"><use href="#i-pillar"/></svg><h3>Tất cả trong một</h3><p>Từ việc xin giấy phép đầu tư, thành lập công ty, mở văn phòng đại diện đến xử lý các vấn đề pháp lý phát sinh và xin giấy phép làm việc cho người nước ngoài tại Việt Nam.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="svc2" data-anchor="linh-vuc" aria-labelledby="svc2-h">
+  <section class="svc2" id="linh-vuc" aria-labelledby="svc2-h">
     <div class="wrap">
-      <div class="o4-head o4-head--c rv"><p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Dịch vụ</p><h2 id="svc2-h">Hai mảng dịch vụ <em>tư vấn chuyên sâu</em></h2></div>
+      <div class="o4-head o4-head--c"><p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Dịch vụ</p><h2 id="svc2-h">Hai mảng dịch vụ <em>tư vấn chuyên sâu</em></h2></div>
       <div class="svc2-grid">
-        <article class="svc2-card rv">
-          <figure><picture><source srcset="assets/img/hd/ky-ket-smoco.webp" type="image/webp"><img src="assets/img/hd/ky-ket-smoco.jpg" width="1920" height="1274" loading="lazy" alt="Lễ ký kết và bàn giao Giấy chứng nhận đăng ký đầu tư cho doanh nghiệp"></picture></figure>
+        <article class="svc2-card">
+          <figure><picture><source srcset="assets/img/hd/ky-ket-smoco.webp" type="image/webp"><img src="assets/img/hd/ky-ket-smoco.jpg" width="1920" height="1274" loading="lazy" alt="Lễ ký kết và bàn giao Giấy chứng nhận đăng ký đầu tư cho doanh nghiệp"></picture><figcaption class="svc2-tag"><svg class="ic"><use href="#i-biz"/></svg>Dành cho doanh nghiệp</figcaption></figure>
           <div class="svc2-body">
-            <p class="svc2-tag"><svg class="ic"><use href="#i-biz"/></svg>Dành cho doanh nghiệp</p>
             <ul class="svc2-list">
               <li><a href="tu-van-doanh-nghiep.html#tien-dau-tu"><span><b>Tư vấn luật đầu tư</b>Giấy chứng nhận đăng ký đầu tư (IRC), thẻ tạm trú cho nhà đầu tư nước ngoài, thành lập công ty FDI</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
               <li><a href="tu-van-doanh-nghiep.html#thanh-lap"><span><b>Tư vấn doanh nghiệp</b>Thành lập, giải thể, đăng ký doanh nghiệp, mở văn phòng đại diện</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
-              <li><a href="tu-van-doanh-nghiep.html#dat-dai"><span><b>Tư vấn luật đất đai</b>Quyền sử dụng đất, tranh chấp đất đai, pháp lý đất cho dự án đầu tư</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
+              <li><a href="tu-van-doanh-nghiep.html#hop-dong"><span><b>Tư vấn luật thương mại</b></span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
               <li><a href="tu-van-doanh-nghiep.html#thue-ke-toan"><span><b>Tư vấn thuế – kế toán</b>Thuế, báo cáo tài chính và nghiệp vụ kế toán cho doanh nghiệp</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
               <li><a href="tu-van-ca-nhan.html#doanh-nghiep"><span><b>Giới thiệu nguồn nhân lực</b>Giấy phép lao động và thủ tục cho người nước ngoài làm việc tại Việt Nam</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
             </ul>
-            <a class="btn o4-btn" href="tu-van-doanh-nghiep.html">Xem dịch vụ doanh nghiệp</a>
+            <a class="svc2-more" href="tu-van-doanh-nghiep.html">Xem dịch vụ doanh nghiệp</a>
           </div>
         </article>
-        <article class="svc2-card rv">
-          <figure><picture><source srcset="assets/img/dv/lao-dong.webp" type="image/webp"><img src="assets/img/dv/lao-dong.webp" width="900" height="600" loading="lazy" alt="Hỗ trợ giấy phép lao động cho người nước ngoài"></picture></figure>
+        <article class="svc2-card">
+          <figure><picture><source srcset="assets/img/dv/lao-dong.webp" type="image/webp"><img src="assets/img/dv/lao-dong.webp" width="900" height="600" loading="lazy" alt="Hỗ trợ giấy phép lao động cho người nước ngoài"></picture><figcaption class="svc2-tag"><svg class="ic"><use href="#i-globe"/></svg>Người có quốc tịch nước ngoài</figcaption></figure>
           <div class="svc2-body">
-            <p class="svc2-tag"><svg class="ic"><use href="#i-globe"/></svg>Người có quốc tịch nước ngoài</p>
             <ul class="svc2-list">
               <li><a href="tu-van-ca-nhan.html#giay-phep"><span><b>Giấy phép làm việc tại Việt Nam</b>Xin cấp mới, gia hạn, cấp lại giấy phép lao động</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
               <li><a href="tu-van-ca-nhan.html#hoi-dap"><span><b>Tư vấn tạm trú</b>Thẻ tạm trú cho bản thân và gia đình</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
               <li><a href="lien-he.html"><span><b>Chương trình định cư</b>Tư vấn và hỗ trợ pháp lý cho việc định cư tại Việt Nam cho bản thân và gia đình</span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
             </ul>
-            <a class="btn o4-btn" href="tu-van-ca-nhan.html">Xem dịch vụ cho cá nhân</a>
+            <a class="svc2-more" href="tu-van-ca-nhan.html">Xem dịch vụ cho cá nhân</a>
+          </div>
+        </article>
+        <article class="svc2-card">
+          <figure><picture><source srcset="assets/img/dv/dat-dai.webp" type="image/webp"><img src="assets/img/dv/dat-dai.webp" width="900" height="600" loading="lazy" alt="Tư vấn pháp lý về đất đai"></picture><figcaption class="svc2-tag"><svg class="ic"><use href="#i-land"/></svg>Tư vấn luật đất đai</figcaption></figure>
+          <div class="svc2-body">
+            <ul class="svc2-list">
+              <li><a href="lien-he.html"><span><b>Thủ tục cấp giấy chứng nhận quyền sử dụng đất</b></span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
+              <li><a href="lien-he.html"><span><b>Giải quyết tranh chấp</b></span><svg class="ic"><use href="#i-arrow"/></svg></a></li>
+            </ul>
+            <a class="svc2-more" href="lien-he.html">Liên hệ tư vấn đất đai</a>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="proc" aria-labelledby="proc-h">
+  <section class="proc px" aria-labelledby="proc-h">
     <div class="wrap">
-      <div class="o4-head o4-head--c rv"><p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Quy trình làm việc</p><h2 id="proc-h">Bốn bước, <em>rõ ràng từ đầu đến cuối</em></h2></div>
-      <ol class="proc-list">
-        <li class="rv"><span class="proc-no">1</span><h3>Tiếp nhận và tư vấn ban đầu</h3><p>Nghe nhu cầu, kiểm tra điều kiện, xác định thủ tục phù hợp.</p></li>
-        <li class="rv"><span class="proc-no">2</span><h3>Báo giá và ký hợp đồng</h3><p>Danh mục hồ sơ, thời gian dự kiến, phí trọn gói bằng văn bản.</p></li>
-        <li class="rv"><span class="proc-no">3</span><h3>Chuẩn bị và nộp hồ sơ</h3><p>NVC soạn hồ sơ, dịch thuật, hợp pháp hóa (nếu cần), nộp và theo dõi với cơ quan nhà nước.</p></li>
-        <li class="rv"><span class="proc-no">4</span><h3>Bàn giao kết quả và hỗ trợ sau cấp phép</h3><p>Nhận giấy tờ, hướng dẫn nghĩa vụ tiếp theo, nhắc lịch gia hạn và báo cáo định kỳ.</p></li>
+      <div class="px-head">
+        <div><p class="px-lab"><i aria-hidden="true"></i>Quy trình làm việc</p><h2 id="proc-h">Bốn bước, rõ ràng từ đầu đến cuối</h2></div>
+        <a class="btn btn-gold px-btn" href="#dat-lich">Đặt lịch tư vấn <svg class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ol class="px-list">
+        <li><p class="px-no">Bước 01</p><h3>Tiếp nhận và tư vấn ban đầu</h3><p>Nghe nhu cầu, kiểm tra điều kiện, xác định thủ tục phù hợp.</p></li>
+        <li><p class="px-no">Bước 02</p><h3>Báo giá và ký hợp đồng</h3><p>Danh mục hồ sơ, thời gian dự kiến, phí trọn gói bằng văn bản.</p></li>
+        <li><p class="px-no">Bước 03</p><h3>Chuẩn bị và nộp hồ sơ</h3><p>NVC soạn hồ sơ, dịch thuật, hợp pháp hóa (nếu cần), nộp và theo dõi với cơ quan nhà nước.</p></li>
+        <li><p class="px-no">Bước 04</p><h3>Bàn giao kết quả và hỗ trợ sau cấp phép</h3><p>Nhận giấy tờ, hướng dẫn nghĩa vụ tiếp theo, nhắc lịch gia hạn và báo cáo định kỳ.</p></li>
       </ol>
+      <span class="px-line" aria-hidden="true"></span>
     </div>
   </section>
 
-  <section class="o4-quotes" aria-labelledby="q-h">
-    <div class="wrap">
-      <div class="o4-head o4-head--c rv"><p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Chia sẻ từ khách hàng</p><h2 id="q-h">Khách hàng <em>phản hồi về chúng tôi</em></h2></div>
-      <div class="quotes">
-        <figure class="quote rv"><p>Chúng tôi tìm thấy ở NVC không chỉ một đối tác pháp lý, mà là người bạn đồng hành đáng tin cậy trên con đường đầu tư tại thị trường Việt Nam.</p><footer><span class="quote-av" aria-hidden="true">N</span>Đại diện một tập đoàn đầu tư từ Nhật Bản</footer></figure>
-        <figure class="quote rv"><p>Khi doanh nghiệp của chúng tôi cần tư vấn pháp lý, chúng tôi đã quyết định lựa chọn NVC và thực sự không hề thất vọng. Sự chuyên nghiệp, tận tâm của họ đã giúp công ty chúng tôi vượt qua những thách thức pháp lý một cách suôn sẻ.</p><footer><span class="quote-av" aria-hidden="true">H</span>Chị Hạnh – Khách hàng tại TP HCM</footer></figure>
+  <section class="o4-quotes qx" aria-labelledby="q-h">
+    <div class="qx-bg" aria-hidden="true"><picture><source media="(max-width:900px)" srcset="assets/img/cover4/web/toa-an-sm.webp"><img src="assets/img/cover4/web/toa-an.webp" width="2400" height="1350" loading="lazy" alt=""></picture></div>
+    <div class="wrap qx-in">
+      <span class="qx-line" aria-hidden="true"></span>
+      <span class="qx-mark" aria-hidden="true">&ldquo;</span>
+      <p class="qx-lab">Chia sẻ từ khách hàng</p>
+      <h2 id="q-h">Khách hàng phản hồi về chúng tôi</h2>
+      <div class="qx-grid">
+        <figure class="qx-q"><span class="qx-qm" aria-hidden="true">&ldquo;</span><blockquote><p>Chúng tôi tìm thấy ở NVC không chỉ một đối tác pháp lý, mà là người bạn đồng hành đáng tin cậy trên con đường đầu tư tại thị trường Việt Nam.</p></blockquote><figcaption>Đại diện một tập đoàn đầu tư từ Nhật Bản</figcaption></figure>
+        <figure class="qx-q"><span class="qx-qm" aria-hidden="true">&ldquo;</span><blockquote><p>Khi doanh nghiệp của chúng tôi cần tư vấn pháp lý, chúng tôi đã quyết định lựa chọn NVC và thực sự không hề thất vọng. Sự chuyên nghiệp, tận tâm của họ đã giúp công ty chúng tôi vượt qua những thách thức pháp lý một cách suôn sẻ.</p></blockquote><figcaption>Chị Hạnh – Khách hàng tại TP HCM</figcaption></figure>
+      </div>
+      <span class="qx-line" aria-hidden="true"></span>
+    </div>
+  </section>
+</div>
+
+
+<section class="acts" id="hoat-dong">
+  <div class="wrap">
+    <div class="orn" aria-hidden="true"><span></span><svg class="ic"><use href="#i-scale"/></svg><span></span></div>
+    <div class="acts-head">
+      <p class="label"><svg class="seal"><use href="#seal"/></svg>Hoạt động</p>
+      <h2>Hồ sơ NVC đã đồng hành</h2>
+    </div>
+    <div class="ax">
+      <article class="ax-main">
+        <figure><picture><source srcset="assets/img/hd/ky-ket-smoco.webp" type="image/webp"><img src="assets/img/hd/ky-ket-smoco.jpg" width="1920" height="1274" loading="lazy" alt="Lễ ký kết và bàn giao Giấy chứng nhận đăng ký đầu tư"></picture></figure>
+        <div class="ax-body">
+          <p class="ax-meta"><b>Đầu tư</b><i aria-hidden="true"></i>13/01/2025</p>
+          <h3>Ký kết và bàn giao Giấy chứng nhận đăng ký đầu tư cho công ty Singapore có chủ sở hữu tại Nhật Bản</h3>
+          <a class="btn btn-gold ax-btn" href="tin-tuc.html">Xem hoạt động <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <div class="ax-row">
+        <article class="ax-card">
+          <figure><picture><source srcset="assets/img/hd/sgh-singapore.webp" type="image/webp"><img src="assets/img/hd/sgh-singapore.jpg" width="1400" height="929" loading="lazy" alt="Ký kết hợp đồng thuê lại đất với SGH"></picture></figure>
+          <div class="ax-body"><p class="ax-meta"><b>Đất đai</b></p><h3>Hỗ trợ nhà đầu tư Singapore ký hợp đồng thuê lại đất của Công ty CP Đầu tư Sài Gòn Huế (SGH)</h3><a class="ax-more" href="tin-tuc.html">Xem chi tiết <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+        </article>
+        <article class="ax-card">
+          <figure><picture><source srcset="assets/img/hd/hoi-nghi-tokyo.webp" type="image/webp"><img src="assets/img/hd/hoi-nghi-tokyo.jpg" width="1400" height="598" loading="lazy" alt="Hội nghị xúc tiến đầu tư tại Tokyo"></picture></figure>
+          <div class="ax-body"><p class="ax-meta"><b>Tokyo</b></p><h3>Hội nghị xúc tiến, kết nối đầu tư Nhật Bản vào tỉnh Thừa Thiên Huế</h3><a class="ax-more" href="tin-tuc.html">Xem chi tiết <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+        </article>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="o4-lead" data-anchor="luat-su" aria-labelledby="o4-lead-h">
+<div class="p2o1 p2o1b">
+  <section class="o4-lead" id="luat-su" aria-labelledby="p2-o4-lead-h">
     <div class="wrap o4-lead-grid">
-      <figure class="o4-lead-fig rv"><picture><source srcset="assets/img/team/giam-doc.webp" type="image/webp"><img src="assets/img/team/giam-doc.jpg" width="800" height="1000" loading="lazy" alt="Luật sư Nguyễn Văn Choi, Giám đốc"></picture></figure>
-      <div class="o4-lead-txt rv">
+      <figure class="o4-lead-fig"><picture><source srcset="assets/img/team/giam-doc.webp" type="image/webp"><img src="assets/img/team/giam-doc.jpg" width="800" height="1000" loading="lazy" alt="Luật sư Nguyễn Văn Choi, Giám đốc"></picture></figure>
+      <div class="o4-lead-txt">
         <p class="o4-lab o4-lab--l"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Ban lãnh đạo</p>
-        <h2 id="o4-lead-h">Luật sư <em>Nguyễn Văn Choi</em></h2>
+        <h2 id="p2-o4-lead-h">Luật sư <em>Nguyễn Văn Choi</em></h2>
         <p class="o4-lead-role">Giám đốc Công ty Luật TNHH MTV Quốc tế NVC</p>
-        <blockquote><p>Nhà sáng lập Daystar Group. Công ty đầu tư hợp tác quốc tế Daystar, đơn vị uy tín về việc đưa người lao động đi làm việc tại Nhật Bản.</p></blockquote>
+        <blockquote><p>NVC đặt sứ mệnh trở thành cầu nối an toàn, hiệu quả giữa nhà đầu tư với thị trường, giữa doanh nghiệp với hành lang pháp lý. Chúng tôi giúp doanh nghiệp xây dựng cấu trúc hoạt động minh bạch, bền vững và phù hợp pháp luật.</p></blockquote>
         <dl class="o4-lead-facts">
           <div><dt>Kinh nghiệm</dt><dd>Hơn 20 năm tư vấn đầu tư</dd></div>
           <div><dt>Trọng tâm</dt><dd>Đầu tư, doanh nghiệp FDI, đất đai</dd></div>
@@ -212,69 +515,44 @@
     </div>
   </section>
 
-  <section class="o4-news" data-anchor="hoat-dong" aria-labelledby="o4-news-h">
-    <div class="wrap">
-      <div class="o4-head o4-head--row rv"><div><p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Tin tức</p><h2 id="o4-news-h">Tin tức và <em>kiến thức pháp lý</em></h2></div><a class="btn o4-btn" href="tin-tuc.html">Xem tất cả tin</a></div>
-      <div class="o4-news-grid">
-        <article class="o4-post rv"><a href="tin-tuc.html">
-          <figure><picture><source srcset="assets/img/news/hop-tac-viet-nhat.webp" type="image/webp"><img src="assets/img/news/hop-tac-viet-nhat.jpg" width="1200" height="800" loading="lazy" alt=""></picture></figure>
-          <p class="o4-post-cat">Tin tức chung</p><h3>Việt Nam – Nhật Bản thúc đẩy hợp tác đầu tư: NVC đồng hành pháp lý cùng doanh nghiệp FDI</h3><span class="o4-more">Đọc bài viết</span></a></article>
-        <article class="o4-post rv"><a href="tin-tuc.html">
-          <figure><picture><source srcset="assets/img/news/luat-dau-tu-2025.webp" type="image/webp"><img src="assets/img/news/luat-dau-tu-2025.jpg" width="1200" height="800" loading="lazy" alt=""></picture></figure>
-          <p class="o4-post-cat">Tư vấn đầu tư</p><h3>Luật Đầu tư 2025 hiệu lực 2026: 5 thay đổi nhà đầu tư nước ngoài cần biết</h3><span class="o4-more">Đọc bài viết</span></a></article>
-        <article class="o4-post rv"><a href="tin-tuc.html">
-          <figure><picture><source srcset="assets/img/news/the-tam-tru.webp" type="image/webp"><img src="assets/img/news/the-tam-tru.jpg" width="1200" height="800" loading="lazy" alt=""></picture></figure>
-          <p class="o4-post-cat">Tư vấn đầu tư</p><h3>Thủ tục xin thẻ tạm trú cho nhà đầu tư nước ngoài tại Việt Nam 2026</h3><span class="o4-more">Đọc bài viết</span></a></article>
-      </div>
-    </div>
-  </section>
-
-  <div class="meander o4-mz o4-mz--dk" aria-hidden="true"></div>
-  <div class="o4-marquee" aria-hidden="true"><div class="o4-mq-track"><div><span>Uy tín</span><svg class="ic"><use href="#i-scale"/></svg><span>Chính trực</span><svg class="ic"><use href="#i-scale"/></svg><span>Tận tâm</span><svg class="ic"><use href="#i-scale"/></svg><span>Tư vấn đầu tư</span><svg class="ic"><use href="#i-scale"/></svg><span>Doanh nghiệp FDI</span><svg class="ic"><use href="#i-scale"/></svg><span>Đất đai</span><svg class="ic"><use href="#i-scale"/></svg><span>Thuế – kế toán</span><svg class="ic"><use href="#i-scale"/></svg><span>Việt Nam – Nhật Bản</span><svg class="ic"><use href="#i-scale"/></svg></div><div><span>Uy tín</span><svg class="ic"><use href="#i-scale"/></svg><span>Chính trực</span><svg class="ic"><use href="#i-scale"/></svg><span>Tận tâm</span><svg class="ic"><use href="#i-scale"/></svg><span>Tư vấn đầu tư</span><svg class="ic"><use href="#i-scale"/></svg><span>Doanh nghiệp FDI</span><svg class="ic"><use href="#i-scale"/></svg><span>Đất đai</span><svg class="ic"><use href="#i-scale"/></svg><span>Thuế – kế toán</span><svg class="ic"><use href="#i-scale"/></svg><span>Việt Nam – Nhật Bản</span><svg class="ic"><use href="#i-scale"/></svg></div></div></div>
-  <div class="meander o4-mz o4-mz--dk" aria-hidden="true"></div>
-
-  <section class="o4-book" data-anchor="dat-lich" aria-labelledby="o4-book-h">
+  <section class="o4-book bx" id="dat-lich" aria-labelledby="p2-o4-book-h">
+    <div class="bx-bg" aria-hidden="true"><picture><source srcset="assets/img/stock/nu-than-cong-ly.webp" type="image/webp"><img src="assets/img/stock/nu-than-cong-ly.jpg" width="1800" height="1200" loading="lazy" alt=""></picture></div>
     <div class="wrap o4-book-grid">
-      <div class="o4-book-info rv">
+      <div class="o4-book-info">
         <p class="o4-lab"><span></span><svg class="ic ic-sm"><use href="#i-pillar"/></svg>Liên hệ</p>
-        <h2 id="o4-book-h">Đặt lịch <em>tư vấn pháp lý</em></h2>
+        <h2 id="p2-o4-book-h">Đặt lịch <em>tư vấn pháp lý</em></h2>
         <p>Quý khách vui lòng điền thông tin và yêu cầu vào mẫu bên cạnh để nhận được sự tư vấn từ đội ngũ luật sư chuyên gia của chúng tôi.</p>
-        <!--CONTACT-->
-<ul class="o4-contact">
-          <li><span><svg class="ic"><use href="#i-phone"/></svg></span><div><small>Gọi cho chúng tôi</small><a href="tel:+84943957779">0943 957 779</a> · <a href="tel:+842343667779">0234 3 667 779</a></div></li>
+        <ul class="o4-contact">
+          <li><span><svg class="ic"><use href="#i-phone"/></svg></span><div><small>Gọi cho chúng tôi</small><a href="tel:+84943957779">0943 957 779</a><span class="sep">·</span><a href="tel:+842343667779">0234 3 667 779</a></div></li>
           <li><span><svg class="ic"><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:info@nvclawfirm.com">info@nvclawfirm.com</a></div></li>
           <li><span><svg class="ic"><use href="#i-pin"/></svg></span><div><small>Trụ sở chính</small>Số 1 Điềm Phùng Thị, Phường Vỹ Dạ, Thành phố Huế</div></li>
           <li><span><svg class="ic"><use href="#i-clock"/></svg></span><div><small>Giờ làm việc</small>T2 – T6: 08:00 – 17:30 · T7: 08:00 – 12:00</div></li>
         </ul>
-<!--/CONTACT-->
       </div>
-      <!--FORM-->
-<form class="o4-form rv" id="o4Form" novalidate>
+      <form class="o4-form" id="bookForm" novalidate>
         <div class="row2">
-          <label><span>Họ và tên</span><input name="name" autocomplete="name" required></label>
-          <label><span>Điện thoại hoặc email</span><input name="contact" autocomplete="email" required></label>
+          <label><span class="sr">Họ và tên</span><input placeholder="Họ và tên" name="name" autocomplete="name" required><em class="err" id="e-name"></em></label>
+          <label><span class="sr">Điện thoại hoặc email</span><input placeholder="Điện thoại hoặc email" name="contact" autocomplete="email" required><em class="err" id="e-contact"></em></label>
         </div>
         <div class="row2">
-          <label><span>Lĩnh vực</span><select name="area"><option>Tư vấn luật đầu tư</option><option>Tư vấn doanh nghiệp</option><option>Tư vấn luật đất đai</option><option>Tư vấn thuế – kế toán</option><option>Giới thiệu nguồn nhân lực</option><option>Giấy phép lao động, thẻ tạm trú</option><option>Chương trình định cư</option></select></label>
-          <label><span>Khu vực</span><select name="region"><option>Huế</option><option>TP.HCM</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Nhật Bản</option><option>Khác</option></select></label>
+          <label><span class="sr">Lĩnh vực</span><select name="area"><option>Tư vấn luật đầu tư</option><option>Tư vấn doanh nghiệp</option><option>Tư vấn luật thương mại</option><option>Tư vấn thuế – kế toán</option><option>Giới thiệu nguồn nhân lực</option><option>Giấy phép làm việc tại Việt Nam</option><option>Tư vấn tạm trú</option><option>Chương trình định cư</option><option>Tư vấn luật đất đai</option></select></label>
+          <label><span class="sr">Khu vực</span><select name="region"><option>Huế</option><option>TP.HCM</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Nhật Bản</option><option>Khác</option></select></label>
         </div>
-        <label><span>Nội dung</span><textarea name="msg" rows="4"></textarea></label>
+        <label><span class="sr">Nội dung</span><textarea placeholder="Nội dung cần tư vấn" name="msg" rows="4"></textarea></label>
         <button class="btn btn-gold btn-block" type="submit">Gửi yêu cầu tư vấn <svg class="ic"><use href="#i-arrow"/></svg></button>
-        <p class="form-note">Bản demo, form chưa gửi đi</p>
-        <p class="form-ok" role="status" hidden>Đã ghi nhận yêu cầu (bản demo, chưa gửi)</p>
+        <p class="form-ok" id="formOk" role="status" hidden>Đã ghi nhận yêu cầu (bản demo, chưa gửi)</p>
       </form>
-<!--/FORM-->
     </div>
   </section>
 </div>
+
 </main>
 
-<!--FTR-->
-<footer class="ftr" id="chan-trang">
+<footer class="ftr" id="lien-he">
   <div class="meander" aria-hidden="true"></div>
   <div class="wrap ftr-grid">
     <div>
-      <a class="brand" href="index.html"><img src="assets/img/logo-nvc.png" width="40" height="40" alt=""><span><strong>NVC Law Firm</strong><small>Công ty Luật Quốc tế</small></span></a>
+      <a class="brand" href="#top"><img src="assets/img/logo-nvc.png" width="40" height="40" alt=""><span><strong>NVC Law Firm</strong><small>Công ty Luật Quốc tế</small></span></a>
       <p class="ftr-slogan">Kỳ vọng của bạn là mục tiêu của chúng tôi</p>
     </div>
     <div>
@@ -294,12 +572,9 @@
   <nav class="wrap ftr-links" aria-label="Chân trang"><a href="index.html">Trang chủ</a><a href="tu-van-doanh-nghiep.html">Tư vấn doanh nghiệp</a><a href="tu-van-ca-nhan.html">Tư vấn cá nhân</a><a href="tin-tuc.html">Tin tức</a><a href="gioi-thieu.html">Giới thiệu</a><a href="tuyen-dung.html">Tuyển dụng</a><a href="lien-he.html">Liên hệ</a></nav>
   <div class="wrap ftr-bottom"><p>© 2026 Công ty Luật TNHH MTV Quốc tế NVC. Giấy đăng ký hoạt động số 46 - 2002 - 02 - 0004/TP/ĐKHĐ do Sở Tư pháp Thành phố Huế cấp. Thông tin trên website chỉ mang tính tham khảo, không thay thế ý kiến tư vấn pháp lý cụ thể.</p></div>
 </footer>
-<!--/FTR-->
+
 
 <script src="vendor/lenis.min.js?v=1"></script>
-<script src="js/app.js?v=11"></script>
-<script src="js/cover4.js?v=8"></script>
-<script src="js/o4.js?v=4"></script>
-<nav class="pa-sw" aria-label="Chọn phương án"><a href="index.html" aria-current="page">Phương án 1</a><a href="phuong-an-2.html">Phương án 2</a></nav>
+<script src="js/op2/app.js?v=11"></script>
 </body>
 </html>

@@ -30,7 +30,7 @@ p{margin:0 0 16px}
 ul,ol{margin:0;padding:0;list-style:none}
 figure,dl,dd{margin:0}
 .wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gut)}
-.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ic{width:20px;height:20px;fill:currentColor;stroke:none;flex:none}
 .seal{width:16px;height:16px;fill:var(--gold-deep);color:var(--gold-deep);flex:none}
 .skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--gold);padding:8px 16px;border-radius:var(--r-ctl)}
 .skip:focus{left:8px}
